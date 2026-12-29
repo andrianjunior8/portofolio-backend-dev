@@ -1,6 +1,7 @@
 import { profile } from "@/content/profile";
 import { buttonClass } from "@/components/ui/button";
 import { CopyButton } from "@/components/ui/CopyButton";
+import { CvPreview } from "@/components/ui/CvPreview";
 import { SectionLabel } from "@/components/ui/SectionLabel";
 
 export function Contact() {
@@ -47,7 +48,13 @@ export function Contact() {
           <a href={profile.links.lazulab} target="_blank" rel="noopener noreferrer" className={buttonClass("ghost")}>
             LazuLab ↗
           </a>
-          <a href={profile.cv} download className={buttonClass("primary")}>
+          <CvPreview
+            pages={profile.cvPages}
+            pdf={profile.cv}
+            fileName={profile.cvFileName}
+            ownerName={profile.fullName}
+          />
+          <a href={profile.cv} download={profile.cvFileName} className={buttonClass("primary")}>
             Download CV ↓
           </a>
         </div>

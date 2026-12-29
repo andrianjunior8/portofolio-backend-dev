@@ -22,7 +22,7 @@ export const stack: StackGroup[] = [
       { name: "SQL Server" },
       { name: "Elasticsearch" },
       { name: "Redis" },
-      { name: "Kafka (personal)" },
+      { name: "Kafka" },
       { name: "Debezium" },
       { name: "Firebase" },
     ],

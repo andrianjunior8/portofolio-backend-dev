@@ -11,6 +11,7 @@ const pharosSkills = [
   "MySQL",
   "Elasticsearch",
   "Debezium",
+  "Kafka",
   "Docker",
   "Kubernetes",
   "Jenkins",
