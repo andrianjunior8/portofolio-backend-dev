@@ -48,13 +48,8 @@ export function Contact() {
           <a href={profile.links.lazulab} target="_blank" rel="noopener noreferrer" className={buttonClass("ghost")}>
             LazuLab ↗
           </a>
-          <CvPreview
-            pages={profile.cvPages}
-            pdf={profile.cv}
-            fileName={profile.cvFileName}
-            ownerName={profile.fullName}
-          />
-          <a href={profile.cv} download={profile.cvFileName} className={buttonClass("primary")}>
+          <CvPreview pages={profile.cvPages} pdf={profile.cv} ownerName={profile.fullName} />
+          <a href={profile.cv} download className={buttonClass("primary")}>
             Download CV ↓
           </a>
         </div>

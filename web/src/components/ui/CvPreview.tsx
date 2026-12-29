@@ -16,11 +16,10 @@ const PAGE_HEIGHT = 1683;
 type CvPreviewProps = {
   pages: string[];
   pdf: string;
-  fileName: string;
   ownerName: string;
 };
 
-export function CvPreview({ pages, pdf, fileName, ownerName }: CvPreviewProps) {
+export function CvPreview({ pages, pdf, ownerName }: CvPreviewProps) {
   const dialogRef = useRef<HTMLDialogElement>(null);
   const close = () => dialogRef.current?.close();
 
@@ -42,7 +41,7 @@ export function CvPreview({ pages, pdf, fileName, ownerName }: CvPreviewProps) {
               cv · {pages.length} pages
             </span>
             <div className="flex gap-2">
-              <a href={pdf} download={fileName} className={buttonClass("primary")}>
+              <a href={pdf} download className={buttonClass("primary")}>
                 Download ↓
               </a>
               <button type="button" onClick={close} className={buttonClass("ghost")} aria-label="Close CV preview">

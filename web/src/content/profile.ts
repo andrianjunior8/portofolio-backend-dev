@@ -23,10 +23,10 @@ export const profile = {
     linkedin: "https://www.linkedin.com/in/andrian-karloys/",
     lazulab: "https://www.lazulab.com",
   },
-  cv: "/cv.pdf",
-  // Name the browser saves the CV under, so it stands out in a recruiter's downloads.
-  cvFileName: "Andrian_Junior_Karloys_Ng_Backend_Engineer.pdf",
-  // Page images of cv.pdf for the in-page preview; re-render them whenever the PDF changes.
+  // The file name is what browsers save it as, so it stands out in a recruiter's downloads.
+  // The old /cv.pdf link redirects here (next.config.ts).
+  cv: "/Andrian_Junior_Karloys_Ng_Backend_Engineer.pdf",
+  // Page images of the CV for the in-page preview; re-render them whenever the PDF changes.
   cvPages: ["/cv-preview/page-1.webp", "/cv-preview/page-2.webp"],
   // Transparent cutout PNG in web/public, shown centred in the hero.
   photo: "/andrian-bust.png",

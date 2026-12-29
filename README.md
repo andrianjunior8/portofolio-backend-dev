@@ -39,7 +39,7 @@ Everything visitors read lives in `web/src/content/`. Components hold no copy.
 | `experience.ts` | work history timeline |
 | `stack.ts` | tools grouped by category (`primary: true` gets highlighted) |
 
-Also replace `web/public/cv.pdf` with your real CV.
+Also replace `web/public/Andrian_Junior_Karloys_Ng_Backend_Engineer.pdf` with your real CV.
 
 **The projects, numbers and work history shipped here are invented examples.**
 Swap them for your own before publishing.
